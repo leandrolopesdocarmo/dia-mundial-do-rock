@@ -1,0 +1,42 @@
+/* Mobile (padrão) */
+body {
+    font-size: 14px;
+}
+
+main.papel {
+    width: 90%;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 3rem;
+}
+
+
+/* Tablet */
+@media screen and (min-width: 768px) {
+
+    main.papel {
+        width: 80%;
+        padding: 30px;
+    }
+
+    header h1 {
+        font-size: 5rem;
+    }
+
+}
+
+
+/* Desktop */
+@media screen and (min-width: 1024px) {
+
+    main.papel {
+        max-width: 1000px;
+    }
+
+    header h1 {
+        font-size: 7rem;
+    }
+
+}

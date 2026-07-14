@@ -1,0 +1,135 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'rocks';
+    src: url(../fonts/Rocks\ Personal\ Use.ttf);
+}
+
+@font-face {
+    font-family: 'poopins-semi';
+    src: url(../fonts/Poppins-SemiBold.ttf);
+}
+
+@font-face {
+    font-family: 'rock';
+    src: url(../fonts/Rockwill.ttf);
+}
+
+@font-face {
+    font-family: 'poppins';
+    src: url(../fonts/Poppins-Regular.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(../img/fundo-rock.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+header{
+    background-image: url(../img/banner-rock.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 350px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+header h1{
+    text-align: center;
+    padding: 30px 0;
+    font-family: 'rocks';
+    font-size: 7rem;
+    color: orangered;
+    text-shadow: 3px 3px 10px black;
+}
+
+
+main.papel{
+    background-image: url(../img/fundo2-rock.jpg);
+    background-size: cover;
+    background-position: center;
+    background-color: rgba(190,165,120,0.4);
+    background-blend-mode: multiply;
+    width: 80%;
+    max-width: 1000px;
+    padding: 40px;
+    margin: 40px auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,.45);
+    border-radius: 6px;
+    filter: brightness(0.8);
+}
+    
+
+h2,h3{
+    margin-bottom: 10px; 
+    line-height: 1.6;
+    margin-left: 20px;
+    text-shadow: 2px 2px 2px rgb(150, 149, 149);
+}
+p{
+    font-family: "poppins";
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+h2 {
+    font-family: "rock";
+    margin-bottom: 25px;
+}
+
+h3,strong{
+    font-family: "poppins-semi";
+    margin-top: 40px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 2px whitesmoke;
+}
+
+
+footer {
+    color: aliceblue;
+    background-color:#090909;
+    width: 100%;
+    text-align: center;
+     padding:4px;  
+
+}
+
+.social{
+    width: 50px;
+    margin: 10px;
+    border-radius: 50%;
+    box-shadow: 2px 2px rgba(0, 0, 0, 0.404);
+    box-sizing: border-box;
+}
+
+.social.linkedin:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+    box-shadow: 0 0 10px #0a66c2;
+}
+
+
+.social.github:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+    box-shadow: 0 0 10px #22c55e;
+}
+
+.social.instagram:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+    box-shadow: 0 0 10px #ff4fd8;;
+}
